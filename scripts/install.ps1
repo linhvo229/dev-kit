@@ -117,6 +117,7 @@ When the user's request matches one of these workflows, use the matching skill b
 - Understand, document, or remember code/project knowledge -> ``capture-learning``
 - Received code review feedback -> ``review-feedback``
 - Review README, install docs, guides, or skill docs -> ``docs-review``
+- Create or verify local dev/test seed data, fixtures, or sample SQL rows -> ``seed-data-work``
 - Code review, diff review, implementation check -> ``review-work``
 - Branch ready for final review, commit, or PR -> ``finish-work``
 - Create or revise skills -> ``writing-skills``
